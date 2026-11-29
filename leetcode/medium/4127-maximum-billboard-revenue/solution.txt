@@ -1,0 +1,11 @@
+xn(positions, revenue, gap, boost, lb(positions, positions[i] + 2ll * gap), 0, 1, dp), maxi);
+
+        return dp[i][boosted][used] = maxi;
+    }
+    long long maxRevenue(vector<int>& positions, vector<int>& revenue, int gap, int boost) {
+        int n = positions.size();
+        vector<vector<vector<ll>>> dp(n, vector<vector<ll>>(2, vector<ll>(2, -1)));
+        return max(fxn(positions, revenue, gap, boost, 0, 0, 0, dp),
+                   fxn(positions, revenue, gap, boost, 0, 1, 0, dp));
+    }
+};
