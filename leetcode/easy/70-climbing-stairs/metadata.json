@@ -1,0 +1,24 @@
+{
+  "title": "Climbing Stairs",
+  "titleSlug": "climbing-stairs",
+  "frontendQuestionId": "70",
+  "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-01T12:55:25.801Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-01T12:55:27.777Z"
+}
