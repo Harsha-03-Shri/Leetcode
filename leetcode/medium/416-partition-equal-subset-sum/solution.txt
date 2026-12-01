@@ -1,0 +1,25 @@
+class Solution {
+public:
+    bool canPartition(vector<int>& nums) {
+        int n = nums.size(),sum=0;
+        for(auto it:nums)sum+=it;
+
+        sort(nums.begin(),nums.end());
+
+        if(sum&1)return false;
+
+        sum = sum/2;
+        vector<int>dp(100001,0);
+
+ 
+        dp[0] = 1;
+        for(auto it:nums){
+            for(int i=sum;i>=0;i--){
+                if(dp[i])dp[i+it]=1;
+            }
+        }
+
+        // for(int i=0;i<=sum;i++){
+        //     cout<<i<<":"<<dp[i]<<" ";
+        // }
+        // for(au
