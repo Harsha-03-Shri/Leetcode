@@ -1,0 +1,29 @@
+s[i]))num += s[i];
+
+            if(s[i]==' ' || i==s.length()-1){
+                st.push_back(temp);
+                temp="";
+                int id = stoi(num);
+                it.push_back(id%26);
+                num="";
+            }
+
+        }
+        string ans = "";
+
+        for(auto x:it){
+            cout<<x<<" ";
+        }
+
+        for(int i=0;i<it.size();i++){
+            int back = 26-it[i];
+    
+            for(auto it:st[i]){
+                ans += (char)('a' + ((it-'a')+back)%26);
+            }
+            ans+=' ';
+        }
+        ans.erase(ans.length()-1);
+        return ans;
+    }
+};
