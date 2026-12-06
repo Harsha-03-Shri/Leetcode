@@ -1,4 +1,7 @@
-       }
+ums[mid]==n)return mid;
+            else if(nums[mid] < n)lo = mid + 1;
+            else hi = mid - 1;
+        }
         return -1;
     }
     vector<int> rearrangeArray(vector<int>& nums, long long k) {
@@ -12,7 +15,7 @@
             pre[i] = 1ll*pre[i-1] + 1ll*nums[i];
         }
         int id = bs(pre,k);
-        cout<<id<<"\n";
+        // cout<<id<<"\n";
         if(id==n-1)return {};
         if(id==-1)return nums;
         
@@ -20,7 +23,7 @@
         while(i<n-1 && nums[i]==nums[i+1])i++;
         int j = id;
         while(j>=1 && nums[j]==nums[j-1])j--;
-        cout<<j<<" "<<i;
+        // cout<<j<<" "<<i;
 
         if(i==n-1 && j==0)return {};
         if(i!=n-1)swap(nums[i+1],nums[id]);
