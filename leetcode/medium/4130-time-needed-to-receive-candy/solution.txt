@@ -1,0 +1,18 @@
+class Solution {
+public:
+    int candyDistribution(int numAdults, int numChildren) {
+        int t = -5;
+        // if(numChildren==0)return 0;
+        numChildren += 1;
+        while(numChildren > 0){
+            t+=5;
+            int add = numAdults < 4 ? 4 - numAdults : 0;
+
+            numAdults -= min(numAdults,4);
+
+            numChildren -= min(numChildren,8+add);
+            // cout<<t<<" "<<numAdults<<" "<<numChildren<<"\n";
+        }
+        return t;
+    }
+};
