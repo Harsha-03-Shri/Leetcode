@@ -1,0 +1,24 @@
+{
+  "title": "Minimum Falling Path Sum",
+  "titleSlug": "minimum-falling-path-sum",
+  "frontendQuestionId": "931",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-falling-path-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-09T13:43:29.354Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-09T13:43:31.483Z"
+}
