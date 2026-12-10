@@ -1,0 +1,26 @@
+{
+  "title": "Perfect Squares",
+  "titleSlug": "perfect-squares",
+  "frontendQuestionId": "279",
+  "leetcodeUrl": "https://leetcode.com/problems/perfect-squares/",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T13:01:34.579Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T13:01:36.489Z"
+}
