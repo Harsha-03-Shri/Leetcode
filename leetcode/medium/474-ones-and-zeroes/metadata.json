@@ -1,0 +1,26 @@
+{
+  "title": "Ones and Zeroes",
+  "titleSlug": "ones-and-zeroes",
+  "frontendQuestionId": "474",
+  "leetcodeUrl": "https://leetcode.com/problems/ones-and-zeroes/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "String",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T14:54:38.007Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T14:54:39.892Z"
+}
