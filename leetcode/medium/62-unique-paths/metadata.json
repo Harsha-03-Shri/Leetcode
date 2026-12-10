@@ -1,0 +1,24 @@
+{
+  "title": "Unique Paths",
+  "titleSlug": "unique-paths",
+  "frontendQuestionId": "62",
+  "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+  "difficulty": "Medium",
+  "topics": [
+    "Math",
+    "Dynamic Programming",
+    "Combinatorics"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T17:08:01.584Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T17:08:03.527Z"
+}
