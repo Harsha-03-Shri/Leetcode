@@ -1,0 +1,22 @@
+{
+  "title": "Number of Dice Rolls With Target Sum",
+  "titleSlug": "number-of-dice-rolls-with-target-sum",
+  "frontendQuestionId": "1155",
+  "leetcodeUrl": "https://leetcode.com/problems/number-of-dice-rolls-with-target-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    "Dynamic Programming"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-10T18:54:21.410Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-10T18:54:23.412Z"
+}
