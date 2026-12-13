@@ -1,0 +1,31 @@
+class Solution {
+public:
+    vector<bool> sieve(int n){
+        vector<bool>arr(n+1,true);
+        arr[0]=arr[1]=false;
+
+        for(int i=2;i*i<=n;i++){
+            if(arr[i]){
+                for(int j=i*i;j<=n;j+=i){
+                    arr[j] = false;
+                }
+            }
+        }
+        return arr;
+    }
+    int longestGoodSubsequence(vector<int>& nums) {
+        int n = nums.size();
+        vector<bool> x = sieve(100);
+        // int maxi = 1;
+        vector<int> res={0};
+
+        for(int i=1;i<n;i++){
+            int num = res.back();
+            // cout<<num<<" ";
+            if(x[i-num]){
+                res.push_back(i);
+            }
+        }
+        return max(1,(int)res.size());
+    }
+};
