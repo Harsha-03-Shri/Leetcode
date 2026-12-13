@@ -1,0 +1,18 @@
+nums[k]-nums[j])]){
+                maxi = max(maxi,1 + fxn(nums,k,x,dp));
+            }
+        }
+        return dp[j] = maxi;
+    }
+    int longestGoodSubsequence(vector<int>& nums) {
+        int maxi = *max_element(nums.begin(),nums.end()),n = nums.size();
+        vector<bool>x = sieve(maxi+1);
+
+        vector<int>dp(n,-1);                       // O(n) memory
+        int res = 1;
+        for(int i=0;i<n;i++){
+            res = max(res,fxn(nums,i,x,dp));
+        }
+        return res;
+    }
+};
