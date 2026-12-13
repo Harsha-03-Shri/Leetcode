@@ -1,0 +1,28 @@
+               sum += (x%10);
+                x/=10;
+            }
+            digiSum.push_back(sum);
+        }
+
+        for(int i=n-1;i>=0;i--){
+            mp[digiSum[i]] += 1;
+            post[i] = mp[digiSum[i]];
+        }
+
+        ll sum = 0;
+
+        // for(int i=0;i<n;i++){
+        //     cout<<digiSum[i]<<":"<<post[i]<<" ";
+        // }
+
+        for(int i=0;i<n;i++){
+            for(int j = i+d;j<n;j++){
+                if(digiSum[i]==digiSum[j]){
+                    sum += 1ll*post[j];
+                    break;
+                }
+            }
+        }
+        return sum;
+    }
+};

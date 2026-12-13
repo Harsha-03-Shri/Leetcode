@@ -1,0 +1,20 @@
+{
+  "title": "Count Pairs With Equal Digit Sum and Index Gap",
+  "titleSlug": "count-pairs-with-equal-digit-sum-and-index-gap",
+  "frontendQuestionId": "4140",
+  "leetcodeUrl": "https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/",
+  "difficulty": "Medium",
+  "topics": [],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-13T06:51:32.275Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-13T06:51:34.403Z"
+}
