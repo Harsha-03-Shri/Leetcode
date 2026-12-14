@@ -11,7 +11,7 @@ public:
             for(int j=0;j<i;j++){
 
                 if(nums[j] < nums[i]){
-                    if(maxi==dp[j])cnt[i]+=1;
+                    if(maxi==dp[j])cnt[i]+=cnt[j];
 
                     else if(dp[j] > maxi){
                         maxi = dp[j] ;
@@ -32,7 +32,4 @@ public:
         }
 
         int sum = 0;
-        for(int i=0;i<n;i++){
-            if(dp[i]==maxi)sum += cnt[i];
-        }
-        ret
+ 
