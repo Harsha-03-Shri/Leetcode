@@ -1,0 +1,21 @@
+class Solution {
+public:
+    typedef long long ll;
+    long long extremumRatioSum(vector<int>& nums) {
+        int n = nums.size();
+        ll sum=0,cnt=1;
+
+        for(int i=1;i<n;i++){
+            if(nums[i-1]==nums[i]){
+                cnt+=1;
+                // sum += 1;
+            }
+            else{
+                sum += cnt*(cnt+1)/2;
+                cnt=1;
+            }
+        }
+        if(cnt >= 1)sum += cnt*(cnt+1)/2;
+        return sum;
+    }
+};
