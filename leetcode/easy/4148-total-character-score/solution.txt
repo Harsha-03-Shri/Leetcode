@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int calculateScore(string word, string chars, vector<int>& limits) {
+        unordered_map<char,int>mpW,mpC;
+
+        for(auto it:word)mpW[it]++;
+
+        int n = chars.length(),sum=0;
+
+        for(int i=0;i<n;i++){
+            if(mpW.count(chars[i])){
+                sum += min(limits[i],mpW[chars[i]]);
+            }
+        }
+        return sum;
+    }
+};
