@@ -1,0 +1,25 @@
+{
+  "title": "Coin Change II",
+  "titleSlug": "coin-change-ii",
+  "frontendQuestionId": "518",
+  "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-21T12:57:01.256Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-21T12:57:03.100Z"
+}
