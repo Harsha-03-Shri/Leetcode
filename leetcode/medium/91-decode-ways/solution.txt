@@ -1,4 +1,4 @@
-class Solution {
+ss Solution {
 public:
     int numDecodings(string s) {
         int n = s.length();
@@ -15,7 +15,7 @@ public:
                 if(num >= 10 && num <= 26)dp[i] += dp[i-2];
             }
         }
-        for(auto it:dp)cout<<it<<" ";
+        // for(auto it:dp)cout<<it<<" ";
         return dp[n];
     }
 };
