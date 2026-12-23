@@ -1,0 +1,27 @@
+class Solution {
+public:
+    typedef long long ll;
+    int minimumTotal(vector<vector<int>>& triangle) {
+        int m = triangle.size();
+        vector<vector<ll>>dp(m+1,vector<ll>(m+1,INT_MAX));
+
+        // int buff = (m/2)-1;
+        dp[1][1] = triangle[0][0];
+
+        for(int i=2;i<=m;i++){
+            for(int j=1;j<=triangle[i-1].size();j++){
+                dp[i][j] = 1ll*triangle[i-1][j-1] + min(dp[i-1][j],dp[i-1][j-1]);
+            }
+            // buff--;
+        }
+
+        // for(auto it:dp){
+        //     for(auto x:it){
+        //         cout<<x<<" ";
+        //     }
+        //     cout<<"\n";
+        // }
+        return *min_element(dp[m].begin(),dp[m].end());
+
+    }
+};
