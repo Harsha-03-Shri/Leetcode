@@ -1,0 +1,28 @@
+class Solution {
+public:
+    bool wordBreak(string s, vector<string>& wordDict) {
+        int n = s.length();
+        vector<int>dp(n+1,0);
+        dp[0]=1;
+
+        unordered_map<string,int>mp;
+
+        for(auto it:wordDict)mp[it]=1;
+
+        for(int i=1;i<=n;i++){
+            int id = i-1;
+
+            for(int j=i-1;j>=0;j--){
+
+                if(dp[j]){
+                    string x = s.substr(max(0,j),id-j+1);
+                    if(mp.count(x)){
+                        dp[i] = 1;
+                    }
+                }
+            }
+        }
+        // for(auto it:dp)cout<<it<<" ";
+        return dp[n];
+    }
+};
