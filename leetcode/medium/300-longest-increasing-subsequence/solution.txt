@@ -3,16 +3,19 @@ public:
     int lengthOfLIS(vector<int>& nums) {
         int n = nums.size();
 
-        vector<int>dp(n+1,1);
-
+        vector<int>tails;
+        // int maxi = 0;
+        tails.push_back(nums[0]);
         for(int i=1;i<n;i++){
-            for(int j=i-1;j>=0;j--){
-                if(nums[j] < nums[i])dp[i] = max(dp[i],1+dp[j]);
+            int x = nums[i];
+
+            if(x > tails.back())tails.push_back(x);
+
+            else{
+                auto id = lower_bound(tails.begin(),tails.end(),x) - tails.begin();
+                tails[id] = x;
             }
         }
-        // for(auto it:dp){
-        //     cout<<it<<" ";
-        // }
-        return *max_element(dp.begin(),dp.end());
+        return (int)tails.size();
     }
 };
