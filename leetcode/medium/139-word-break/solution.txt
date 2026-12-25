@@ -1,5 +1,4 @@
-class Solution {
-public:
+blic:
     bool wordBreak(string s, vector<string>& wordDict) {
         int n = s.length();
         vector<int>dp(n+1,0);
@@ -18,6 +17,7 @@ public:
                     string x = s.substr(max(0,j),id-j+1);
                     if(mp.count(x)){
                         dp[i] = 1;
+                        break;
                     }
                 }
             }
