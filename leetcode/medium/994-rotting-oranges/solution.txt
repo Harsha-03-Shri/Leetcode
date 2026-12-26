@@ -1,0 +1,25 @@
+    vector<int>X = {-1,0,1,0},Y = {0,1,0,-1};
+
+        while(!q.empty()){
+            auto [x,y,t] = q.front();
+            q.pop();
+            maxi = max(maxi,t);
+
+            for(int i=0;i<4;i++){
+                int nx = x + X[i],ny = y + Y[i];
+                if(nx >=0 && nx < m && ny>=0 && ny < n && grid[nx][ny]==1){
+                    grid[nx][ny]=0;
+                    q.push({nx,ny,t+1});
+                }
+            }
+
+        }
+
+        for(auto it:grid){
+            for(auto x:it){
+                if(x==1)return -1;
+            }
+        }
+        return maxi;
+    }
+};
