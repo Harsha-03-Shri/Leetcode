@@ -1,0 +1,26 @@
+for(int t=0;t<4;t++){
+            int nx = i + X[t],ny = j + Y[t];
+            if(nx>=0 && nx<m && ny>=0 && ny<n && grid[nx][ny]!='x'){
+                dfs(grid,nx,ny,m,n);
+            }
+        }
+        
+        return;
+
+    }
+    int numIslands(vector<vector<char>>& grid) {
+        int m = grid.size(),n=grid[0].size(),sum=0;
+
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                if(grid[i][j]=='1'){
+                    sum += 1;
+                    dfs(grid,i,j,m,n);
+                }
+            }
+        }
+
+        return sum;
+
+    }
+};
