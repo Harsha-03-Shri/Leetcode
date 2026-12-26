@@ -1,0 +1,25 @@
+{
+  "title": "Clone Graph",
+  "titleSlug": "clone-graph",
+  "frontendQuestionId": "133",
+  "leetcodeUrl": "https://leetcode.com/problems/clone-graph/",
+  "difficulty": "Medium",
+  "topics": [
+    "Hash Table",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-26T11:13:11.642Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-26T11:13:14.099Z"
+}

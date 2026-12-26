@@ -1,0 +1,40 @@
+  }
+    Node(int _val) {
+        val = _val;
+        neighbors = vector<Node*>();
+    }
+    Node(int _val, vector<Node*> _neighbors) {
+        val = _val;
+        neighbors = _neighbors;
+    }
+};
+*/
+
+class Solution {
+public:
+    Node* cloneGraph(Node* node) {
+        if(!node)return node;
+        unordered_map<Node*,Node*>mp;
+
+        queue<Node*>q;
+
+        q.push(node);
+        mp[node] = new Node(node->val);
+
+
+        while(!q.empty()){
+            Node* ptr = q.front();
+            q.pop();
+
+            for(auto it:ptr->neighbors){
+                if(!mp.count(it)){
+                    q.push(it);
+                    mp[it] = new Node(it->val);
+                }
+                mp[ptr]->neighbors.push_back(mp[it]);
+            }
+        }
+
+        return mp[node];
+    }
+};
