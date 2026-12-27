@@ -1,6 +1,4 @@
-class Solution {
-public:
-    vector<vector<int>> adjList(int numCourses,vector<vector<int>>& prerequisites,vector<int>& incomingEdge){
+t>& incomingEdge){
 
         vector<vector<int>>adj(numCourses);
 
@@ -36,4 +34,9 @@ public:
                 incomingEdge[it]--;
 
                 if(!incomingEdge[it])q.push(it);
-     
+            }
+        }
+
+        return cnt==numCourses;
+    }
+};
