@@ -1,0 +1,26 @@
+{
+  "title": "Course Schedule",
+  "titleSlug": "course-schedule",
+  "frontendQuestionId": "207",
+  "leetcodeUrl": "https://leetcode.com/problems/course-schedule/",
+  "difficulty": "Medium",
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-27T10:53:36.303Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-27T10:53:38.648Z"
+}

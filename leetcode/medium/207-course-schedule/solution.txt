@@ -1,0 +1,39 @@
+class Solution {
+public:
+    vector<vector<int>> adjList(int numCourses,vector<vector<int>>& prerequisites,vector<int>& incomingEdge){
+
+        vector<vector<int>>adj(numCourses);
+
+        for(auto it:prerequisites){
+            adj[it[1]].push_back(it[0]);
+            incomingEdge[it[0]]++;
+        }
+
+        return adj;
+    }
+    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
+
+        vector<int>incomingEdge(numCourses,0);
+        vector<vector<int>> adj = adjList(numCourses,prerequisites,incomingEdge);
+
+        queue<int>q;
+
+        int cnt = 0;
+
+        for(int i=0;i<numCourses;i++){
+            if(!incomingEdge[i])q.push(i);
+        }
+
+        while(!q.empty()){
+
+            int node = q.front();
+            q.pop();
+
+            cnt++;
+
+            for(auto it:adj[node]){
+
+                incomingEdge[it]--;
+
+                if(!incomingEdge[it])q.push(it);
+     
