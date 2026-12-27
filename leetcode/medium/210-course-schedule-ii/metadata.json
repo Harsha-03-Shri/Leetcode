@@ -1,0 +1,25 @@
+{
+  "title": "Course Schedule II",
+  "titleSlug": "course-schedule-ii",
+  "frontendQuestionId": "210",
+  "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-27T11:04:06.086Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-27T11:04:08.353Z"
+}
