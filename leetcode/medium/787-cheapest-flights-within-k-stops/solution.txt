@@ -1,0 +1,23 @@
+
+
+        set<tuple<int,int,int>> st;
+        st.insert({0, 0, src});
+
+        while (!st.empty()) {
+            auto [w, stop, node] = *st.begin();
+            st.erase(st.begin());
+
+            if (node == dst) return w;
+
+            if (stop >= stops[node]) continue;
+            stops[node] = stop;
+
+            if (stop > k) continue;
+
+            for (auto& [price, next] : adj[node]) {
+                st.insert({w + price, stop + 1, next});
+            }
+        }
+        return -1;
+    }
+};
