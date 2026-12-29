@@ -1,0 +1,20 @@
+        while(!st.empty()){
+            auto [w,node] = *st.begin();
+            st.erase(st.begin());
+
+            for(auto it:adj[node]){
+                int xn = it.first;
+                int xt = it.second;
+
+                if(w + xt < time[xn]){
+                    st.erase({time[xn],xn});
+                    time[xn] = xt + w;
+                    st.insert({time[xn],xn});
+                }
+
+            }
+        }
+
+        time[0] = -1;
+        // for(auto it:time)cout<<it<<" ";
+        int maxi = *max_e
