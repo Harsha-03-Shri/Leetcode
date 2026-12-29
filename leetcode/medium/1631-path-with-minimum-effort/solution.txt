@@ -1,5 +1,4 @@
-        auto [effort,x,y] = *st.begin();
-            st.erase(st.begin());
+st.erase(st.begin());
 
             for(int i=0;i<4;i++){
                 int nx = x + X[i], ny = y + Y[i];
