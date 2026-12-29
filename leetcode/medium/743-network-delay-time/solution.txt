@@ -1,3 +1,9 @@
+adjList(times,n);
+
+        set<pair<int,int>>st;
+
+        st.insert({0,k});
+
         while(!st.empty()){
             auto [w,node] = *st.begin();
             st.erase(st.begin());
@@ -17,4 +23,8 @@
 
         time[0] = -1;
         // for(auto it:time)cout<<it<<" ";
-        int maxi = *max_e
+        int maxi = *max_element(time.begin(),time.end());
+        return maxi==INT_MAX ? -1:maxi;
+
+    }
+};
