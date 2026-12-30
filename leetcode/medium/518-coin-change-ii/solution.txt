@@ -1,20 +1,22 @@
 class Solution {
 public:
     int change(int amount, vector<int>& coins) {
-        int n = coins.size();
-        if(amount==0)return 1;
-        vector<unsigned int>dp(5001,0);
-        
-        // for(auto it:coins)dp[it]=1;
 
-        dp[0]=1;
+        int n = coins.size();
+        sort(coins.begin(),coins.end());
+
+        vector<unsigned int>dp(100001,0);
+        dp[0] = 1;
 
         for(auto it:coins){
-            for(int i=it;i<=amount;i++){
-                if(dp[i-it])dp[i]+=dp[i-it];
+            for(int j=it;j<=amount;j++){
+                if(dp[j-it]){
+                    // cout<<j-it<<" ";
+                    dp[j]+=dp[j-it];
+                }
             }
         }
-        // for(int i=0;i<=amount;i++)cout<<dp[i]<<" ";
+        // for(auto it:dp)cout<<it<<" ";
         return dp[amount];
     }
 };
