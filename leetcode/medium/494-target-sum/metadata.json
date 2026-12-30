@@ -1,0 +1,26 @@
+{
+  "title": "Target Sum",
+  "titleSlug": "target-sum",
+  "frontendQuestionId": "494",
+  "leetcodeUrl": "https://leetcode.com/problems/target-sum/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Backtracking",
+    "Knapsack Problem",
+    "0-1 Knapsack"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-30T18:20:33.130Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-30T18:20:35.037Z"
+}
