@@ -1,0 +1,39 @@
+class Solution {
+public:
+    int par(vector<int>& parent,int n){
+        if(parent[n]==n)return n;
+
+        return parent[n] = par(parent,parent[n]);
+    }
+    int merge(int u,int v , vector<int>& parent,vector<int>& rank){
+        int uPar = par(parent,u);
+        int vPar = par(parent,v);
+
+        if(uPar==vPar)return 1;
+
+        if(rank[u]==rank[v]){
+            rank[uPar]++;
+            parent[vPar] = uPar;
+        }
+        else if(rank[uPar] > rank[vPar]){
+            parent[vPar] = uPar;
+        }
+        else{
+            parent[uPar] = vPar;
+        }
+        return 0;
+    }
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int n = isConnected.size(),sum=0;
+        vector<int>parent(n,0),rank(n,0);
+
+        for(int i=0;i<n;i++)parent[i]=i;
+
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                if(isConnected[i][j])sum+=merge(i,j,parent,rank);
+            }
+        }
+        // cout<<sum;
+        set<int>st;
+        for(auto it:parent)
