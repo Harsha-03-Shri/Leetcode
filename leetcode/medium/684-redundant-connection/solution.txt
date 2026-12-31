@@ -1,0 +1,34 @@
+parent,int n){
+        if(parent[n]==n)return n;
+
+        return parent[n] = par(parent,parent[n]);
+    }
+    bool merge(int u,int v,vector<int>& parent,vector<int>& rank){
+        int vPar = par(parent,v);
+        int uPar = par(parent,u);
+
+        if(vPar==uPar)return true;
+        if(rank[vPar]==rank[uPar]){
+            parent[vPar] = uPar;
+            rank[uPar]++;
+        }
+        else if(rank[vPar] > rank[uPar]){
+            parent[uPar] = vPar;
+        }
+        else parent[vPar] = uPar;
+
+        return false;
+    }
+    vector<int> findRedundantConnection(vector<vector<int>>& edges) {
+        int n = edges.size();
+
+        vector<int>parent(n+1,0),rank(n+1,0);
+
+        for(int i=0;i<=n;i++)parent[i]=i;
+
+        for(auto it:edges){
+            if(merge(it[0],it[1],parent,rank))return it;
+        }
+        return vector<int>{};
+    }
+};
