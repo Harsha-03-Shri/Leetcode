@@ -1,0 +1,18 @@
+           while (!q.empty()) {
+                auto [node, colour] = q.front();
+                q.pop();
+
+                for (auto it : graph[node]) {
+                    if (vis[it] != -1 && colour == vis[it]) {
+                        return false;
+                    }
+                    if (vis[it] == -1) {
+                        q.push({it, !colour});
+                        vis[it] = !colour;
+                    }
+                }
+            }
+        }
+        return true;
+    }
+};
